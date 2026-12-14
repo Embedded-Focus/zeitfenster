@@ -1,6 +1,6 @@
 services:
   caddy:
-    image: caddy:2-alpine@sha256:eb4d35b7452d1ab6171fbdbe8d9275b2301dad6dad92115d91e19fb9b24d510f
+    image: caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
     ports:
       - "8080:80"
     volumes:
@@ -43,7 +43,7 @@ services:
       - "5232"
 
   init-calendars:
-    image: curlimages/curl:latest@sha256:3fb7e13e5d179a845c97d78204f3f1064d1907037f26a3ebf91710571151fd93
+    image: curlimages/curl:latest@sha256:7e4453d5b75226300a567e6b7b865d8c0da503d1550bbf5cd57849d69c8d9d4c
     volumes:
       - ./init-calendars.sh:/init-calendars.sh:ro
     entrypoint: ["/bin/sh", "/init-calendars.sh"]
