@@ -1,4 +1,4 @@
-FROM ghcr.io/astral-sh/uv:python3.14-trixie-slim@sha256:637619278855a77885a94312efa7decd8479ca6cec5f959e134cbab96582821e AS builder
+FROM ghcr.io/astral-sh/uv:python3.14-trixie-slim@sha256:7e6ab7c586d3c3f04c87402afbd6ff91173fc7b127f4ee76e89c57e95a7cfca6 AS builder
 
 ARG UV_LINK_MODE=copy
 
@@ -16,7 +16,7 @@ EOT
 # Keep the runtime on the same Python minor version as the builder stage: the
 # venv is copied across stages, so a 3.15 runtime cannot load packages
 # installed for 3.14 (uvicorn was missing at start-up with a 3.15 base).
-FROM python:3.14-slim-trixie@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+FROM python:3.15-slim-trixie@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 
 WORKDIR /app
 
