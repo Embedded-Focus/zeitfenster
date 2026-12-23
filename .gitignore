@@ -23,6 +23,7 @@ tests/output/
 .agent-circus/
 .direnv/
 .env.enc
+tasks/
 
 # Internal-only documents (not for the public repo)
 SECURITY_REVIEW.md
