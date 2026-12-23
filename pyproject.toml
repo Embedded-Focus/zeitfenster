@@ -45,4 +45,4 @@ testpaths = ["tests"]
 
 [[tool.ty.overrides]]
 include = ["src/zeitfenster/caldav_client.py"]
-rules = { invalid-type-form = "ignore", call-non-callable = "ignore" }
+rules = { invalid-type-form = "ignore", not-callable = "ignore" }
