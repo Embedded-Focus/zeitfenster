@@ -16,7 +16,7 @@ EOT
 # Keep the runtime on the same Python minor version as the builder stage: the
 # venv is copied across stages, so a 3.15 runtime cannot load packages
 # installed for 3.14 (uvicorn was missing at start-up with a 3.15 base).
-FROM python:3.14-slim-trixie@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0
+FROM python:3.15-slim-trixie@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 WORKDIR /app
 
